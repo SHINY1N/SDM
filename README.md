@@ -1,0 +1,2 @@
+# Shiny Data Manager 1.1
+Android WebView for ALDI TALK with 50-second refresh and opt-in automatic +1 GB requests. Sign in manually. Pause for OTP. No credentials stored outside WebView. Background operation and portal detection are untested. APK built via GitHub Actions.
