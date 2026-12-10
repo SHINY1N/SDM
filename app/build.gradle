@@ -1,4 +1,4 @@
 plugins { id 'com.android.application' }
 android { namespace 'dev.shiny.datamanager'; compileSdk 35
- defaultConfig { applicationId 'dev.shiny.datamanager'; minSdk 26; targetSdk 34; versionCode 2; versionName '1.1' }
+ defaultConfig { applicationId 'dev.shiny.datamanager'; minSdk 26; targetSdk 34; versionCode 3; versionName '1.2' }
 }
